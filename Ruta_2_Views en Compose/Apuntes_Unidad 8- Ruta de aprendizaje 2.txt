@@ -1,0 +1,28 @@
+Unidad 8: Compose con Views
+--------Apuntes-Ruta de aprendizaje 2: Views en Compose-------
+Agrega la dependencia de anuncios de Servicios de Play al archivo build.gradle.kts de la app.
+
+app/build.gradle.kts
+
+
+android {
+   ...
+   dependencies {
+      ...
+      implementation("com.google.android.gms:play-services-ads:22.2.0")
+   }
+}
+
+Para habilitar el banner del anuncio y realizar pruebas, agrega el siguiente valor al manifiesto de Android antes de la etiqueta activity:
+
+AndroidManifest.xml
+
+
+...
+<meta-data
+   android:name="com.google.android.gms.ads.APPLICATION_ID"
+   android:value="ca-app-pub-3940256099942544~3347511713" />
+
+…
+
+En esta sección, crearás la lista de opciones de colores y la barra de calificación para completar el cuadro de diálogo de entrada. La lista de opciones de colores es el componente que permite elegir un color, y la barra de calificación permite seleccionar una calificación del jugo.
